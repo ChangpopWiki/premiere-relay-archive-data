@@ -1,7 +1,7 @@
 time_slot	column_a	column_b	column_c	column_d	column_e	video_id	channel_id	title	channel_title	scheduled_start_time	actual_start_time	actual_end_time
-23:00												
-23:05												
-23:10												
+23:00	나는아무것도몰라요	https://youtu.be/jvd6x87YOEg	3:52	1		jvd6x87YOEg	UC0e0-1WmiGtfj1WFbDDuHRA	"[창팝] 자그마한 쌀"	나는아무것도몰라요	2026-12-06T14:00:00Z	2026-12-06T14:00:11Z	2026-12-06T14:04:58Z
+23:05	맹혜리	https://youtu.be/9Sls02a_N34	4:35	1		9Sls02a_N34	UCMyXD9rg7rsUqSMCPy8CWng	"Jacket (Live Mix) | 2026 C-POP YEAR END CONCERT"	맹혜리	2026-12-06T14:05:00Z	2026-12-06T14:05:10Z	2026-12-06T14:10:41Z
+23:10	CHASI	https://youtu.be/6SklAMV2hrw	3:05	1		6SklAMV2hrw	UC4YKRTiDMJ9a1szIRp7fhrw	"메벤남 - 하루종일"	CHASI	2026-12-06T14:10:00Z	2026-12-06T14:10:08Z	2026-12-06T14:14:11Z
 23:15												
 23:20												
 23:25												
