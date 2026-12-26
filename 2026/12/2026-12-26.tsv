@@ -1,7 +1,7 @@
 time_slot	column_a	column_b	column_c	column_d	column_e	video_id	channel_id	title	channel_title	scheduled_start_time	actual_start_time	actual_end_time
-23:00												
-23:05												
-23:10												
+23:00	창팝용	https://youtu.be/GdRmrFgKOkg	3:02	2	둠팝	GdRmrFgKOkg	UC-6V2KF8UierJH9EXkjoQEw	"[창팝] DR.RE - Doomsday"	창팝용	2026-12-26T14:00:00Z	2026-12-26T14:00:06Z	2026-12-26T14:05:07Z
+23:05	Null_X	https://youtu.be/xfS4eX-k0LU	3:11	2		xfS4eX-k0LU	UCtkP8AkK54jedYUQHV3LZ9A	메앓이	Null_X	2026-12-26T14:05:00Z	2026-12-26T14:05:08Z	2026-12-26T14:10:16Z
+23:10	아무개	https://youtu.be/I7EdvuYsKf4	4:28	2		I7EdvuYsKf4	UCS7q34wxwIxtezOXztLpMCw	"내 이른 삶 숨이, 내일은 쌀숭이"	아무개	2026-12-26T14:10:00Z	2026-12-26T14:10:09Z	
 23:15												
 23:20												
 23:25												
