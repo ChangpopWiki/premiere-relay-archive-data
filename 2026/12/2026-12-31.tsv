@@ -1,8 +1,8 @@
 time_slot	column_a	column_b	column_c	column_d	column_e	video_id	channel_id	title	channel_title	scheduled_start_time	actual_start_time	actual_end_time
-23:00												
-23:05												
-23:10												
-23:15												
+23:00	레이지	https://youtu.be/CcJO1NM7Ni8	3:34	2		CcJO1NM7Ni8	UC6Yhz_2ciq5Ym3Ojkv9LqCA	"경계 (界隈)"	레이지	2026-12-31T14:00:00Z	2026-12-31T14:00:06Z	2026-12-31T14:05:39Z
+23:05	Null_X	https://youtu.be/SG52-KykLmk	3:14	2		SG52-KykLmk	UCtkP8AkK54jedYUQHV3LZ9A	"회피 뉴 비어"	Null_X	2026-12-31T14:05:00Z	2026-12-31T14:05:11Z	2026-12-31T14:10:19Z
+23:10	창팝용	https://youtu.be/nRxyTmRkXEk	3:18	2		nRxyTmRkXEk	UC-6V2KF8UierJH9EXkjoQEw	"[창팝/리믹스] 숨셔 Live Concert Ver. | 2026 창팝 연말 콘서트(아님) 4K LIVE(맞음)"	창팝용	2026-12-31T14:10:00Z	2026-12-31T14:10:09Z	2026-12-31T14:15:23Z
+23:15	무명음악가	https://youtu.be/TOv3FGo9sDw	3:48	2		TOv3FGo9sDw	UCZAN2AiP1W0mLuIGsWP_Hmw	"[창팝] Businessman | 4K MV"	무명음악가	2026-12-31T14:15:00Z	2026-12-31T14:15:06Z	
 23:20												
 23:25												
 23:30												
